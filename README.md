@@ -3,7 +3,12 @@
 </p>
 
 <p align="center">
+  <a href="https://www.linkedin.com/in/miguelleme"><img src="https://img.shields.io/badge/LINKEDIN-miguelleme-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:Miguel.a.leme@gmail.com"><img src="https://img.shields.io/badge/GMAIL-Enviar%20e--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
   <a href="https://github.com/ProfMiguelleme?tab=repositories"><img src="https://img.shields.io/badge/GITHUB-ProfMiguelleme-181717?style=for-the-badge&logo=github" alt="GitHub"></a>
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/RIBEIR%C3%83O%20PRETO-SP-0A66C2?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Ribeirão Preto, SP">
   <img src="https://img.shields.io/badge/MIND%20TECH-Solu%C3%A7%C3%B5es-00A896?style=for-the-badge" alt="Mind Tech Soluções">
 </p>
@@ -16,7 +21,7 @@
 - 🤝 Gestão de pessoas
 - 🏢 Mind Tech Soluções
 - 📍 Ribeirão Preto, São Paulo
-- 💫 Vamos conversar? Me siga aqui no GitHub ou abra uma *issue* nos meus repositórios públicos
+- 💫 Vamos conversar? Me chame no [LinkedIn](https://www.linkedin.com/in/miguelleme) ou por [e-mail](mailto:Miguel.a.leme@gmail.com)
 
 ## 🛠️ Stack
 
