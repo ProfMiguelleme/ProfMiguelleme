@@ -3,7 +3,7 @@
 **Professor | Desenvolvimento Python, Django, SQL, Excel, Power BI | Gestão de Pessoas | Consultor em Inteligência de Negócio e IoT**
 
 📍 Ribeirão Preto - SP - Brasil  
-🏢 [Mind Tech Soluções](https://github.com/ProfMiguelleme)
+🏢 Mind Tech Soluções
 
 ## 🚀 Sobre mim
 
