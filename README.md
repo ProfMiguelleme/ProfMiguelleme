@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="Banner tecnológico" alt="Prof. Miguelleme - Python, Django, SQL, Excel, Power BI, IA e IoT" width="100%">
+  <img src="Banner tecnológico.png" alt="Prof. Miguelleme - Python, Django, SQL, Excel, Power BI, IA e IoT" width="100%">
 </p>
 
 <p align="center">
